@@ -197,7 +197,7 @@ export default function HomePage() {
             <div>
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-black uppercase tracking-[0.2em] text-willbry-teal backdrop-blur">
                 <Leaf size={15} />
-                Smart Farming, Smarter Foods
+               CONSULTANCY • RESEARCH • TRAINING • INNOVATION
               </div>
 
               <h1 className="max-w-4xl text-5xl font-black leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
