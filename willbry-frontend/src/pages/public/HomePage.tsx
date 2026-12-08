@@ -201,12 +201,15 @@ export default function HomePage() {
               </div>
 
               <h1 className="max-w-4xl text-5xl font-black leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
-                Transforming Agriculture in Uganda Through Innovation
+               Driving Innovation. Empowering Enterprises. Delivering Solutions.
               </h1>
 
               <p className="mt-7 max-w-2xl text-lg leading-8 text-willbry-green-100">
-                WillBry Agro-Innovations builds digital farming tools, value-added foods,
-                farmer training systems, and green economy solutions for a more resilient agricultural future.
+            WillBry Agro-Innovations Limited provides research, training, project planning, and tailored consultancy services to businesses, institutions, and development partners. 
+            
+            We help transform ideas into practical solutions, strengthen organizational capacity, and support sustainable development.
+
+             Our expertise also extends to agriculture, where we support value addition, digital farming, and agricultural enterprise development.
               </p>
 
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
