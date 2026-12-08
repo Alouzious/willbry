@@ -208,8 +208,7 @@ export default function HomePage() {
             WillBry Agro-Innovations Limited provides research, training, project planning, and tailored consultancy services to businesses, institutions, and development partners. 
             
             We help transform ideas into practical solutions, strengthen organizational capacity, and support sustainable development.
-
-             Our expertise also extends to agriculture, where we support value addition, digital farming, and agricultural enterprise development.
+           Our expertise also extends to agriculture, where we support value addition, digital farming, and agricultural enterprise development.
               </p>
 
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
